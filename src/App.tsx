@@ -52,6 +52,7 @@ import {
 import { isFirebaseConfigured } from './firebaseConfig';
 import { soundEngine } from './audio/soundEngine';
 import { BoardView } from './components/BoardView';
+import { GameChooser } from './components/GameChooser';
 import { LandingScreen } from './components/LandingScreen';
 import { CharacterSelect } from './components/CharacterSelect';
 import { MiniGameHost } from './components/minigames/MiniGameHost';
@@ -75,6 +76,7 @@ const ENGINE_CONTEXT: EngineContext = {
 setDefaultEngineContext(ENGINE_CONTEXT);
 
 interface InitialRoute {
+  selectedGame: 'chooser' | 'candyland';
   mode: ViewMode;
   roomCode?: string;
   tvJoinMode: 'host' | 'guest';
@@ -82,27 +84,42 @@ interface InitialRoute {
 
 function readInitialRoute(): InitialRoute {
   if (typeof window === 'undefined') {
-    return { mode: 'landing', tvJoinMode: 'host' };
+    return { selectedGame: 'chooser', mode: 'landing', tvJoinMode: 'host' };
   }
   const params = new URLSearchParams(window.location.search);
   const rawRoom = params.get('room');
   const rawMode = params.get('mode')?.toLowerCase();
+  const rawGame = params.get('game')?.toLowerCase();
 
   if (rawRoom) {
     const clean = sanitizeRoomCode(rawRoom);
     if (isValidRoomCode(clean)) {
       if (rawMode === 'tv') {
-        return { mode: 'tv', roomCode: clean, tvJoinMode: 'guest' };
+        return {
+          selectedGame: 'candyland',
+          mode: 'tv',
+          roomCode: clean,
+          tvJoinMode: 'guest',
+        };
       }
-      return { mode: 'tablet', roomCode: clean, tvJoinMode: 'host' };
+      return {
+        selectedGame: 'candyland',
+        mode: 'tablet',
+        roomCode: clean,
+        tvJoinMode: 'host',
+      };
     }
   }
 
   if (rawMode === 'tv' || rawMode === 'tablet' || rawMode === 'mirror') {
-    return { mode: rawMode, tvJoinMode: 'host' };
+    return { selectedGame: 'candyland', mode: rawMode, tvJoinMode: 'host' };
   }
 
-  return { mode: 'landing', tvJoinMode: 'host' };
+  if (rawGame === 'candyland') {
+    return { selectedGame: 'candyland', mode: 'landing', tvJoinMode: 'host' };
+  }
+
+  return { selectedGame: 'chooser', mode: 'landing', tvJoinMode: 'host' };
 }
 
 function DrawnCardVisual({ card }: { card: Card }) {
@@ -768,6 +785,9 @@ const MirrorMode: React.FC<MirrorModeProps> = ({ onExit }) => {
 
 export function App() {
   const initialRoute = useMemo(() => readInitialRoute(), []);
+  const [selectedGame, setSelectedGame] = useState<'chooser' | 'candyland'>(
+    initialRoute.selectedGame
+  );
   const [viewMode, setViewMode] = useState<ViewMode>(initialRoute.mode);
   const [initialRoomCode, setInitialRoomCode] = useState<string | undefined>(
     initialRoute.roomCode
@@ -778,6 +798,10 @@ export function App() {
 
   // Update SPA document title on view transitions (accessibility 2.4.2)
   useEffect(() => {
+    if (selectedGame === 'chooser') {
+      document.title = "Emma's Game World — Choose Your Adventure";
+      return;
+    }
     const titles: Record<ViewMode, string> = {
       landing: 'Candyland Family Adventure',
       tv:
@@ -788,7 +812,7 @@ export function App() {
       mirror: 'Play Together | Candyland Family Adventure',
     };
     document.title = titles[viewMode];
-  }, [viewMode, tvJoinMode]);
+  }, [selectedGame, viewMode, tvJoinMode]);
 
   const handleExitToLanding = useCallback(() => {
     soundEngine.stopVoice();
@@ -802,11 +826,26 @@ export function App() {
     }
   }, []);
 
+  const handleBackToGameChooser = useCallback(() => {
+    soundEngine.stopVoice();
+    soundEngine.stopBgm();
+    soundEngine.playButtonTap();
+    setInitialRoomCode(undefined);
+    setTvJoinMode('host');
+    setViewMode('landing');
+    setSelectedGame('chooser');
+    if (typeof window !== 'undefined' && window.location.search) {
+      const cleanUrl = `${window.location.pathname}${window.location.hash}`;
+      window.history.replaceState({}, '', cleanUrl);
+    }
+  }, []);
+
   const handleSelectMode = useCallback((mode: Exclude<ViewMode, 'landing'>) => {
     void soundEngine.unlock();
     soundEngine.playButtonTap();
     setInitialRoomCode(undefined);
     setTvJoinMode('host');
+    setSelectedGame('candyland');
     setViewMode(mode);
   }, []);
 
@@ -815,8 +854,22 @@ export function App() {
     soundEngine.playButtonTap();
     setInitialRoomCode(undefined);
     setTvJoinMode('guest');
+    setSelectedGame('candyland');
     setViewMode('tv');
   }, []);
+
+  if (selectedGame === 'chooser') {
+    return (
+      <div className="app-shell">
+        <GameChooser
+          onSelectCandyland={() => {
+            setSelectedGame('candyland');
+            setViewMode('landing');
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="app-shell">
@@ -824,6 +877,7 @@ export function App() {
         <LandingScreen
           onSelectMode={handleSelectMode}
           onJoinGuestTv={handleJoinGuestTv}
+          onBackToGames={handleBackToGameChooser}
           isFirebaseConfigured={isFirebaseConfigured}
         />
       )}

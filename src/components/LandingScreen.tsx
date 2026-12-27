@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import {
+  ArrowLeft,
   Maximize2,
   Minimize2,
   MonitorPlay,
@@ -18,6 +19,8 @@ export interface LandingScreenProps {
   onSelectMode: (mode: Exclude<ViewMode, 'landing'>) => void;
   /** Called when a remote household wants to join an existing TV room as a synced Guest TV. */
   onJoinGuestTv?: () => void;
+  /** Called to return to Emma's Game World chooser. */
+  onBackToGames?: () => void;
   /** Optional quick-join callback if a room code was entered directly. */
   onQuickJoinRoom?: (roomCode: string) => void;
   /** Whether online Firebase sync is configured (displays a helpful subtle pill). */
@@ -29,6 +32,7 @@ const PREVIEW_FAMILY = CHARACTERS;
 export const LandingScreen: React.FC<LandingScreenProps> = ({
   onSelectMode,
   onJoinGuestTv,
+  onBackToGames,
   isFirebaseConfigured = false,
 }) => {
   const [hiddenTokens, setHiddenTokens] = useState<Record<string, boolean>>({});
@@ -36,6 +40,17 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
 
   return (
     <main className="landing-page">
+      {onBackToGames && (
+        <button
+          type="button"
+          className="landing-back-games-btn"
+          onClick={onBackToGames}
+          aria-label="Back to All Games"
+        >
+          <ArrowLeft size={19} aria-hidden="true" />
+          <span>All Games</span>
+        </button>
+      )}
       {canFullscreen && (
         <button
           type="button"

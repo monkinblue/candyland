@@ -1,0 +1,665 @@
+{
+    "version":  1,
+    "generatedBy":  "elevenlabs",
+    "basePath":  "/rainbow-sketchbook/assets/audio/",
+    "cueCount":  64,
+    "cues":  {
+                 "narration-title":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-title.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  6.26,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  101190,
+                                         "transcript":  "Welcome to Emma\u0027s Rainbow Sketchbook! Hop into any glowing arch to paint a page awake!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-opening-1":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/narration-opening-1.mp3",
+                                             "category":  "narration",
+                                             "durationSec":  16.67,
+                                             "volume":  1,
+                                             "loop":  false,
+                                             "bytes":  267955,
+                                             "transcript":  "Deep inside Emma\u0027s sketchbook lived Wigglebean—eighteen wiggly legs, three bouncy tufts, and a heart full of crayon magic! Above the warm paper hills shone a glorious rainbow, scritch-scratched bright from red to violet.",
+                                             "speaker":  "Narrator"
+                                         },
+                 "narration-opening-2":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/narration-opening-2.mp3",
+                                             "category":  "narration",
+                                             "durationSec":  17.28,
+                                             "volume":  1,
+                                             "loop":  false,
+                                             "bytes":  277568,
+                                             "transcript":  "Only one messy cloud hid on the rainbow\u0027s edge: the Grumble-Smudge, who worried dark cocoa-plum didn\u0027t belong. One lonely sniffle turned into a wobbling... \"AAA-SMUDGE!\"—and WHOOSH! All six rainbow colors tumbled off the page!",
+                                             "speaker":  "Narrator"
+                                         },
+                 "narration-opening-3":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/narration-opening-3.mp3",
+                                             "category":  "narration",
+                                             "durationSec":  10.12,
+                                             "volume":  1,
+                                             "loop":  false,
+                                             "bytes":  163048,
+                                             "transcript":  "Wigglebean\u0027s little green belly sprout gave a brave wiggle-whoosh! \"Don\u0027t worry, rainbow—eighteen fast feet can find every color and bring our smudgy friend home!\"",
+                                             "speaker":  "Narrator"
+                                         },
+                 "narration-biome-red":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/narration-biome-red.mp3",
+                                             "category":  "narration",
+                                             "durationSec":  13.51,
+                                             "volume":  1,
+                                             "loop":  false,
+                                             "bytes":  216964,
+                                             "transcript":  "Welcome to Ember Bounce Meadow, where the red core of Emma\u0027s rainbow used to glow warm as a cozy blanket! Without its crimson spark, the bouncy poppies went flat—let\u0027s paint them pop-pop-popping again!",
+                                             "speaker":  "Narrator"
+                                         },
+                 "narration-biome-orange":  {
+                                                "file":  "/rainbow-sketchbook/assets/audio/narration-biome-orange.mp3",
+                                                "category":  "narration",
+                                                "durationSec":  13.7,
+                                                "volume":  1,
+                                                "loop":  false,
+                                                "bytes":  220308,
+                                                "transcript":  "Up through terracotta arches lies Spiral-Sun Canyon, where Emma\u0027s swirling orange sun spins golden breezes! The canyon winds went hush-a-shush—time to twirl-a-whirl the warm apricot sky awake!",
+                                                "speaker":  "Narrator"
+                                            },
+                 "narration-biome-yellow":  {
+                                                "file":  "/rainbow-sketchbook/assets/audio/narration-biome-yellow.mp3",
+                                                "category":  "narration",
+                                                "durationSec":  14.05,
+                                                "volume":  1,
+                                                "loop":  false,
+                                                "bytes":  225742,
+                                                "transcript":  "High above the paper folds float Giggle-Cloud Peaks, pillowy with buttercup sunbeams and secret lemon-ink doodles! When the yellow starlight scattered, the clouds forgot how to giggle—let\u0027s glow them bright!",
+                                                "speaker":  "Narrator"
+                                            },
+                 "narration-biome-green":  {
+                                               "file":  "/rainbow-sketchbook/assets/audio/narration-biome-green.mp3",
+                                               "category":  "narration",
+                                               "durationSec":  13.68,
+                                               "volume":  1,
+                                               "loop":  false,
+                                               "bytes":  219890,
+                                               "transcript":  "Tucked inside a leafy sketchbook fold grows Belly-Sprout Jungle—the very garden where Wigglebean\u0027s green belly sprout began! All the curling crayon vines rolled up for a nap—let\u0027s hum them awake and grow!",
+                                               "speaker":  "Narrator"
+                                           },
+                 "narration-biome-blue":  {
+                                              "file":  "/rainbow-sketchbook/assets/audio/narration-biome-blue.mp3",
+                                              "category":  "narration",
+                                              "durationSec":  12.52,
+                                              "volume":  1,
+                                              "loop":  false,
+                                              "bytes":  201500,
+                                              "transcript":  "Down where cool blue crayon strokes ripple like rain-puddles lies Puddle-Ripple Lagoon! The waterfall slowed to a sleepy drip-drop—let\u0027s blow shiny bubbles to lift the lagoon!",
+                                              "speaker":  "Narrator"
+                                          },
+                 "narration-biome-violet":  {
+                                                "file":  "/rainbow-sketchbook/assets/audio/narration-biome-violet.mp3",
+                                                "category":  "narration",
+                                                "durationSec":  14,
+                                                "volume":  1,
+                                                "loop":  false,
+                                                "bytes":  225324,
+                                                "transcript":  "At the crown of Emma\u0027s sketchbook stretches Zigzag Aurora Arch—woven from swirling pink zigzags and deep indigo stars! The sky-ribbons tangled in the dark—let\u0027s zip-zoodle-zing them glowing across the twilight!",
+                                                "speaker":  "Narrator"
+                                            },
+                 "narration-restore-red":  {
+                                               "file":  "/rainbow-sketchbook/assets/audio/narration-restore-red.mp3",
+                                               "category":  "narration",
+                                               "durationSec":  7.18,
+                                               "volume":  1,
+                                               "loop":  false,
+                                               "bytes":  115818,
+                                               "transcript":  "POP-WHOOSH! Blazing Berry-Red rushes back to Emma\u0027s Rainbow—warm, cozy, and full of bounce!",
+                                               "speaker":  "Narrator"
+                                           },
+                 "narration-restore-orange":  {
+                                                  "file":  "/rainbow-sketchbook/assets/audio/narration-restore-orange.mp3",
+                                                  "category":  "narration",
+                                                  "durationSec":  7.12,
+                                                  "volume":  1,
+                                                  "loop":  false,
+                                                  "bytes":  114982,
+                                                  "transcript":  "SWIRL-A-SHINE! Golden Terracotta-Orange twirls home to Emma\u0027s Rainbow like sunshine in a hug!",
+                                                  "speaker":  "Narrator"
+                                              },
+                 "narration-restore-yellow":  {
+                                                  "file":  "/rainbow-sketchbook/assets/audio/narration-restore-yellow.mp3",
+                                                  "category":  "narration",
+                                                  "durationSec":  6.54,
+                                                  "volume":  1,
+                                                  "loop":  false,
+                                                  "bytes":  105787,
+                                                  "transcript":  "TWINKLE-ZING! Buttercup-Yellow bursts back onto Emma\u0027s Rainbow with a shower of sunny giggles!",
+                                                  "speaker":  "Narrator"
+                                              },
+                 "narration-restore-green":  {
+                                                 "file":  "/rainbow-sketchbook/assets/audio/narration-restore-green.mp3",
+                                                 "category":  "narration",
+                                                 "durationSec":  6.1,
+                                                 "volume":  1,
+                                                 "loop":  false,
+                                                 "bytes":  98682,
+                                                 "transcript":  "SPROUT-A-BLOOM! Lush Emerald-Green curls joyfully home across Emma\u0027s Rainbow!",
+                                                 "speaker":  "Narrator"
+                                             },
+                 "narration-restore-blue":  {
+                                                "file":  "/rainbow-sketchbook/assets/audio/narration-restore-blue.mp3",
+                                                "category":  "narration",
+                                                "durationSec":  7.08,
+                                                "volume":  1,
+                                                "loop":  false,
+                                                "bytes":  114564,
+                                                "transcript":  "SPLISH-SHIMMER! Cool Cerulean-Blue flows smoothly back into Emma\u0027s Rainbow like a happy rain song!",
+                                                "speaker":  "Narrator"
+                                            },
+                 "narration-restore-violet":  {
+                                                  "file":  "/rainbow-sketchbook/assets/audio/narration-restore-violet.mp3",
+                                                  "category":  "narration",
+                                                  "durationSec":  8.09,
+                                                  "volume":  1,
+                                                  "loop":  false,
+                                                  "bytes":  130447,
+                                                  "transcript":  "ZIGZAG-ZING! Shimmering Indigo-Violet crowns Emma\u0027s Rainbow in dazzling pink-and-purple starlight!",
+                                                  "speaker":  "Narrator"
+                                              },
+                 "narration-finale-1":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/narration-finale-1.mp3",
+                                            "category":  "narration",
+                                            "durationSec":  16.84,
+                                            "volume":  1,
+                                            "loop":  false,
+                                            "bytes":  270463,
+                                            "transcript":  "All six colors blazed across the sky—yet tucked behind the terracotta hill sat a tiny, trembling cocoa-plum cloud. \"I\u0027m sorry I sneezed your rainbow away,\" whispered the Grumble-Smudge. \"Messy dark colors never belong in pretty pictures...\"",
+                                            "speaker":  "Narrator"
+                                        },
+                 "narration-finale-2":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/narration-finale-2.mp3",
+                                            "category":  "narration",
+                                            "durationSec":  18.09,
+                                            "volume":  1,
+                                            "loop":  false,
+                                            "bytes":  290525,
+                                            "transcript":  "Wigglebean didn\u0027t scold—Wigglebean pitter-pattered close and wrapped ALL eighteen wiggly legs in the World\u0027s Biggest Tickle-Hug! \"Silly smudge!\" giggled Wigglebean. \"Without messy cocoa-plum and midnight curls, how could the bright colors shine so brave?\"",
+                                            "speaker":  "Narrator"
+                                        },
+                 "narration-finale-3":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/narration-finale-3.mp3",
+                                            "category":  "narration",
+                                            "durationSec":  17.87,
+                                            "volume":  1,
+                                            "loop":  false,
+                                            "bytes":  287182,
+                                            "transcript":  "The Grumble-Smudge blushed rosy-warm and nestled proudly right back onto the rainbow\u0027s side—making Emma\u0027s masterpiece whole again! Every bold scribble, every wiggly leg, and every wild color belongs here—because this whole magical world was drawn by Emma!",
+                                            "speaker":  "Narrator"
+                                        },
+                 "narration-dedication":  {
+                                              "file":  "/rainbow-sketchbook/assets/audio/narration-dedication.mp3",
+                                              "category":  "narration",
+                                              "durationSec":  10.03,
+                                              "volume":  1,
+                                              "loop":  false,
+                                              "bytes":  161376,
+                                              "transcript":  "Made with love for Emma—may your crayons stay fearless, your rainbows stay wonderfully messy, and your hugs always feel eighteen-legs big.",
+                                              "speaker":  "Narrator"
+                                          },
+                 "wigglebean-giggle-1":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/wigglebean-giggle-1.mp3",
+                                             "category":  "voice",
+                                             "durationSec":  3.37,
+                                             "volume":  0.9,
+                                             "loop":  false,
+                                             "bytes":  55214,
+                                             "transcript":  "Hee-hee-hee! Wiggle-whoosh!",
+                                             "speaker":  "Wigglebean"
+                                         },
+                 "wigglebean-giggle-2":  {
+                                             "file":  "/rainbow-sketchbook/assets/audio/wigglebean-giggle-2.mp3",
+                                             "category":  "voice",
+                                             "durationSec":  3.34,
+                                             "volume":  0.9,
+                                             "loop":  false,
+                                             "bytes":  54378,
+                                             "transcript":  "Tee-hee-hee! Scritch-scratch-hee!",
+                                             "speaker":  "Wigglebean"
+                                         },
+                 "wigglebean-yay":  {
+                                        "file":  "/rainbow-sketchbook/assets/audio/wigglebean-yay.mp3",
+                                        "category":  "voice",
+                                        "durationSec":  3.96,
+                                        "volume":  0.95,
+                                        "loop":  false,
+                                        "bytes":  64409,
+                                        "transcript":  "Boing-a-loo! Yaaay! Pitter-patter-yay!",
+                                        "speaker":  "Wigglebean"
+                                    },
+                 "smudge-sneeze":  {
+                                       "file":  "/rainbow-sketchbook/assets/audio/smudge-sneeze.mp3",
+                                       "category":  "voice",
+                                       "durationSec":  5.63,
+                                       "volume":  0.95,
+                                       "loop":  false,
+                                       "bytes":  91159,
+                                       "transcript":  "Uh... uh... AAA-SMUDGE! Oops...",
+                                       "speaker":  "Grumble-Smudge"
+                                   },
+                 "smudge-grumble":  {
+                                        "file":  "/rainbow-sketchbook/assets/audio/smudge-grumble.mp3",
+                                        "category":  "voice",
+                                        "durationSec":  4.9,
+                                        "volume":  0.9,
+                                        "loop":  false,
+                                        "bytes":  79456,
+                                        "transcript":  "Sniffle... I didn\u0027t mean to sneeze the colors away. Messy dark smudges ruin bright rainbows...",
+                                        "speaker":  "Grumble-Smudge"
+                                    },
+                 "smudge-happy-hug":  {
+                                          "file":  "/rainbow-sketchbook/assets/audio/smudge-happy-hug.mp3",
+                                          "category":  "voice",
+                                          "durationSec":  7.92,
+                                          "volume":  0.95,
+                                          "loop":  false,
+                                          "bytes":  127939,
+                                          "transcript":  "Hee-hee! Eighteen tickly legs! Even cocoa-plum belongs in Emma\u0027s rainbow!",
+                                          "speaker":  "Grumble-Smudge"
+                                      },
+                 "npc-red":  {
+                                 "file":  "/rainbow-sketchbook/assets/audio/npc-red.mp3",
+                                 "category":  "voice",
+                                 "durationSec":  5.82,
+                                 "volume":  0.95,
+                                 "loop":  false,
+                                 "bytes":  94084,
+                                 "transcript":  "Boing-boing, hiya! I\u0027m Bouncy Berry—the bounciest beetle in the whole sketchbook!",
+                                 "speaker":  "Bouncy Berry"
+                             },
+                 "npc-orange":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/npc-orange.mp3",
+                                    "category":  "voice",
+                                    "durationSec":  7.61,
+                                    "volume":  0.95,
+                                    "loop":  false,
+                                    "bytes":  122924,
+                                    "transcript":  "Whoa-a-whoooa, hello! I\u0027m Sunny Swirl—I spun so fast in the sneeze I got dizzy-whizzy!",
+                                    "speaker":  "Sunny Swirl"
+                                },
+                 "npc-yellow":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/npc-yellow.mp3",
+                                    "category":  "voice",
+                                    "durationSec":  6.48,
+                                    "volume":  0.95,
+                                    "loop":  false,
+                                    "bytes":  104533,
+                                    "transcript":  "Tee-hee-twinkle! I\u0027m Doodle-Beam, the giggly kite-star who loves hide-and-seek!",
+                                    "speaker":  "Doodle-Beam"
+                                },
+                 "npc-green":  {
+                                   "file":  "/rainbow-sketchbook/assets/audio/npc-green.mp3",
+                                   "category":  "voice",
+                                   "durationSec":  6.4,
+                                   "volume":  0.95,
+                                   "loop":  false,
+                                   "bytes":  103697,
+                                   "transcript":  "Ribbit-rustle... oh! Hello, cousin Wigglebean! I\u0027m Leafy Loop, from the belly-sprout bush!",
+                                   "speaker":  "Leafy Loop"
+                               },
+                 "npc-blue":  {
+                                  "file":  "/rainbow-sketchbook/assets/audio/npc-blue.mp3",
+                                  "category":  "voice",
+                                  "durationSec":  7.08,
+                                  "volume":  0.95,
+                                  "loop":  false,
+                                  "bytes":  114146,
+                                  "transcript":  "Bloop-yawn... hello, little friend! I\u0027m Splash-Scribble, the daydreaming whale-cloud!",
+                                  "speaker":  "Splash-Scribble"
+                              },
+                 "npc-violet":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/npc-violet.mp3",
+                                    "category":  "voice",
+                                    "durationSec":  8.01,
+                                    "volume":  0.95,
+                                    "loop":  false,
+                                    "bytes":  129193,
+                                    "transcript":  "Purr-zap! Look at those cute cat ears—twinsies! I\u0027m Zip-Zoodle, ribbon-dancer of the Aurora!",
+                                    "speaker":  "Zip-Zoodle"
+                                },
+                 "sfx-crayon-draw":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/sfx-crayon-draw.mp3",
+                                         "category":  "sfx",
+                                         "durationSec":  1.6,
+                                         "volume":  0.8,
+                                         "loop":  false,
+                                         "bytes":  26793
+                                     },
+                 "sfx-page-turn":  {
+                                       "file":  "/rainbow-sketchbook/assets/audio/sfx-page-turn.mp3",
+                                       "category":  "sfx",
+                                       "durationSec":  0.61,
+                                       "volume":  0.85,
+                                       "loop":  false,
+                                       "bytes":  10911
+                                   },
+                 "sfx-color-bloom":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/sfx-color-bloom.mp3",
+                                         "category":  "sfx",
+                                         "durationSec":  2.77,
+                                         "volume":  0.9,
+                                         "loop":  false,
+                                         "bytes":  45601
+                                     },
+                 "sfx-bounce":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/sfx-bounce.mp3",
+                                    "category":  "sfx",
+                                    "durationSec":  0.31,
+                                    "volume":  0.85,
+                                    "loop":  false,
+                                    "bytes":  5895
+                                },
+                 "sfx-sparkle":  {
+                                     "file":  "/rainbow-sketchbook/assets/audio/sfx-sparkle.mp3",
+                                     "category":  "sfx",
+                                     "durationSec":  0.73,
+                                     "volume":  0.85,
+                                     "loop":  false,
+                                     "bytes":  12582
+                                 },
+                 "sfx-bubble":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/sfx-bubble.mp3",
+                                    "category":  "sfx",
+                                    "durationSec":  0.42,
+                                    "volume":  0.85,
+                                    "loop":  false,
+                                    "bytes":  7985
+                                },
+                 "sfx-hug-chime":  {
+                                       "file":  "/rainbow-sketchbook/assets/audio/sfx-hug-chime.mp3",
+                                       "category":  "sfx",
+                                       "durationSec":  1.98,
+                                       "volume":  0.9,
+                                       "loop":  false,
+                                       "bytes":  32644
+                                   },
+                 "sfx-ribbon-zip":  {
+                                        "file":  "/rainbow-sketchbook/assets/audio/sfx-ribbon-zip.mp3",
+                                        "category":  "sfx",
+                                        "durationSec":  0.87,
+                                        "volume":  0.85,
+                                        "loop":  false,
+                                        "bytes":  15090
+                                    },
+                 "music-hub":  {
+                                   "file":  "/rainbow-sketchbook/assets/audio/music-hub.mp3",
+                                   "category":  "music",
+                                   "durationSec":  22.5,
+                                   "volume":  0.45,
+                                   "loop":  true,
+                                   "bytes":  361160
+                               },
+                 "music-finale":  {
+                                      "file":  "/rainbow-sketchbook/assets/audio/music-finale.mp3",
+                                      "category":  "music",
+                                      "durationSec":  22.5,
+                                      "volume":  0.5,
+                                      "loop":  true,
+                                      "bytes":  361160
+                                  },
+                 "music-playful":  {
+                                       "file":  "/rainbow-sketchbook/assets/audio/music-playful.mp3",
+                                       "category":  "music",
+                                       "durationSec":  22.5,
+                                       "volume":  0.45,
+                                       "loop":  true,
+                                       "bytes":  361160
+                                   },
+                 "narration-hub-0":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-0.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  6.68,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  107877,
+                                         "transcript":  "Ooh, our rainbow looks sleepy and gray! Wiggle-hop through any crayon arch to wake up a color!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-1":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-1.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  6.72,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  108713,
+                                         "transcript":  "Hooray—the very first crayon band is singing again! Look how warm the sketchbook feels already!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-2":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-2.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  5.96,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  96592,
+                                         "transcript":  "Two bright bands humming together! Wigglebean\u0027s purple tummy is practically dancing!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-3":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-3.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  5.49,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  89069,
+                                         "transcript":  "Halfway to a full rainbow! Even the paper hills are tapping their toes to the music!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-4":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-4.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  7.15,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  115400,
+                                         "transcript":  "Four glowing colors—scritch-scratch spectacular! Only two more sketchbook pages left to brighten!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-5":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-5.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  7.2,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  116236,
+                                         "transcript":  "Five shimmering bands lighting up the sky! Just one last color hiding before the whole rainbow beams!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-6":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/narration-hub-6.mp3",
+                                         "category":  "narration",
+                                         "durationSec":  8.51,
+                                         "volume":  1,
+                                         "loop":  false,
+                                         "bytes":  137134,
+                                         "transcript":  "ALL SIX COLORS ARE HOME! Wait... hear that tiny sniffle behind the rainbow? Come give our Grumble-Smudge a big Wigglebean hug!",
+                                         "speaker":  "Narrator"
+                                     },
+                 "narration-hub-post-finale":  {
+                                                   "file":  "/rainbow-sketchbook/assets/audio/narration-hub-post-finale.mp3",
+                                                   "category":  "narration",
+                                                   "durationSec":  9.27,
+                                                   "volume":  1,
+                                                   "loop":  false,
+                                                   "bytes":  149673,
+                                                   "transcript":  "Our whole rainbow—cocoa-plum smudge and all—shines forever! Jump into any page to play, paint, or hunt for shiny stickers!",
+                                                   "speaker":  "Narrator"
+                                               },
+                 "narration-studio-welcome":  {
+                                                  "file":  "/rainbow-sketchbook/assets/audio/narration-studio-welcome.mp3",
+                                                  "category":  "narration",
+                                                  "durationSec":  6.01,
+                                                  "volume":  1,
+                                                  "loop":  false,
+                                                  "bytes":  97428,
+                                                  "transcript":  "Emma\u0027s Crayon Studio! Scribble, swirl, stamp stickers, and make your own magic page!",
+                                                  "speaker":  "Narrator"
+                                              },
+                 "npc-red-rescued":  {
+                                         "file":  "/rainbow-sketchbook/assets/audio/npc-red-rescued.mp3",
+                                         "category":  "voice",
+                                         "durationSec":  6.25,
+                                         "volume":  0.95,
+                                         "loop":  false,
+                                         "bytes":  101190,
+                                         "transcript":  "BOING-A-LOO! You woke up every poppy—my antennae are doing happy somersaults!",
+                                         "speaker":  "Bouncy Berry"
+                                     },
+                 "npc-orange-rescued":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/npc-orange-rescued.mp3",
+                                            "category":  "voice",
+                                            "durationSec":  7.35,
+                                            "volume":  0.95,
+                                            "loop":  false,
+                                            "bytes":  118744,
+                                            "transcript":  "Wheee-hee! My terracotta spirals are beaming again—even my two yellow legs are dancing!",
+                                            "speaker":  "Sunny Swirl"
+                                        },
+                 "npc-yellow-rescued":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/npc-yellow-rescued.mp3",
+                                            "category":  "voice",
+                                            "durationSec":  6.29,
+                                            "volume":  0.95,
+                                            "loop":  false,
+                                            "bytes":  101608,
+                                            "transcript":  "Glimmer-giggle-hurray! The whole sky is twinkling like a jar of happy fireflies!",
+                                            "speaker":  "Doodle-Beam"
+                                        },
+                 "npc-green-rescued":  {
+                                           "file":  "/rainbow-sketchbook/assets/audio/npc-green-rescued.mp3",
+                                           "category":  "voice",
+                                           "durationSec":  6.96,
+                                           "volume":  0.95,
+                                           "loop":  false,
+                                           "bytes":  112475,
+                                           "transcript":  "Ribbit-hurray! Look at all those curly green sprouts—my shyness bloomed right into a grin!",
+                                           "speaker":  "Leafy Loop"
+                                       },
+                 "npc-blue-rescued":  {
+                                          "file":  "/rainbow-sketchbook/assets/audio/npc-blue-rescued.mp3",
+                                          "category":  "voice",
+                                          "durationSec":  6.27,
+                                          "volume":  0.95,
+                                          "loop":  false,
+                                          "bytes":  101190,
+                                          "transcript":  "Splish-a-splash, wonderful! Listen to my lagoon hum its cozy lullaby again!",
+                                          "speaker":  "Splash-Scribble"
+                                      },
+                 "npc-violet-rescued":  {
+                                            "file":  "/rainbow-sketchbook/assets/audio/npc-violet-rescued.mp3",
+                                            "category":  "voice",
+                                            "durationSec":  5.99,
+                                            "volume":  0.95,
+                                            "loop":  false,
+                                            "bytes":  97010,
+                                            "transcript":  "Mrow-velous! That zigzag dance lit up the whole sketchbook from corner to corner!",
+                                            "speaker":  "Zip-Zoodle"
+                                        },
+                 "music-red":  {
+                                   "file":  "/rainbow-sketchbook/assets/audio/music-red.mp3",
+                                   "category":  "music",
+                                   "durationSec":  22.5,
+                                   "volume":  0.44,
+                                   "loop":  true,
+                                   "bytes":  361160
+                               },
+                 "music-orange":  {
+                                      "file":  "/rainbow-sketchbook/assets/audio/music-orange.mp3",
+                                      "category":  "music",
+                                      "durationSec":  22.5,
+                                      "volume":  0.44,
+                                      "loop":  true,
+                                      "bytes":  361160
+                                  },
+                 "music-yellow":  {
+                                      "file":  "/rainbow-sketchbook/assets/audio/music-yellow.mp3",
+                                      "category":  "music",
+                                      "durationSec":  22.5,
+                                      "volume":  0.44,
+                                      "loop":  true,
+                                      "bytes":  361160
+                                  },
+                 "music-green":  {
+                                     "file":  "/rainbow-sketchbook/assets/audio/music-green.mp3",
+                                     "category":  "music",
+                                     "durationSec":  22.5,
+                                     "volume":  0.44,
+                                     "loop":  true,
+                                     "bytes":  361160
+                                 },
+                 "music-blue":  {
+                                    "file":  "/rainbow-sketchbook/assets/audio/music-blue.mp3",
+                                    "category":  "music",
+                                    "durationSec":  22.5,
+                                    "volume":  0.44,
+                                    "loop":  true,
+                                    "bytes":  361160
+                                },
+                 "music-violet":  {
+                                      "file":  "/rainbow-sketchbook/assets/audio/music-violet.mp3",
+                                      "category":  "music",
+                                      "durationSec":  22.5,
+                                      "volume":  0.44,
+                                      "loop":  true,
+                                      "bytes":  361160
+                                  }
+             },
+    "aliases":  {
+                    "hub_welcome":  "narration-title",
+                    "opening_1":  "narration-opening-1",
+                    "opening_2":  "narration-opening-2",
+                    "opening_3":  "narration-opening-3",
+                    "biome_red_intro":  "narration-biome-red",
+                    "biome_red_intro_1":  "narration-biome-red",
+                    "biome_orange_intro":  "narration-biome-orange",
+                    "biome_orange_intro_1":  "narration-biome-orange",
+                    "biome_yellow_intro":  "narration-biome-yellow",
+                    "biome_yellow_intro_1":  "narration-biome-yellow",
+                    "biome_green_intro":  "narration-biome-green",
+                    "biome_green_intro_1":  "narration-biome-green",
+                    "biome_blue_intro":  "narration-biome-blue",
+                    "biome_blue_intro_1":  "narration-biome-blue",
+                    "biome_violet_intro":  "narration-biome-violet",
+                    "biome_violet_intro_1":  "narration-biome-violet",
+                    "biome_red_restored":  "narration-restore-red",
+                    "biome_orange_restored":  "narration-restore-orange",
+                    "biome_yellow_restored":  "narration-restore-yellow",
+                    "biome_green_restored":  "narration-restore-green",
+                    "biome_blue_restored":  "narration-restore-blue",
+                    "biome_violet_restored":  "narration-restore-violet",
+                    "finale_1":  "narration-finale-1",
+                    "finale_2":  "narration-finale-2",
+                    "finale_3":  "narration-finale-3",
+                    "emma_dedication":  "narration-dedication",
+                    "npc_red_greet_1":  "npc-red",
+                    "npc_orange_greet_1":  "npc-orange",
+                    "npc_yellow_greet_1":  "npc-yellow",
+                    "npc_green_greet_1":  "npc-green",
+                    "npc_blue_greet_1":  "npc-blue",
+                    "npc_violet_greet_1":  "npc-violet",
+                    "smudge_shy_1":  "smudge-grumble",
+                    "smudge_happy_1":  "smudge-happy-hug",
+                    "hub_progress_0":  "narration-hub-0",
+                    "hub_progress_1":  "narration-hub-1",
+                    "hub_progress_2":  "narration-hub-2",
+                    "hub_progress_3":  "narration-hub-3",
+                    "hub_progress_4":  "narration-hub-4",
+                    "hub_progress_5":  "narration-hub-5",
+                    "hub_progress_6":  "narration-hub-6",
+                    "hub_post_finale":  "narration-hub-post-finale",
+                    "studio_welcome":  "narration-studio-welcome",
+                    "npc_red_rescued":  "npc-red-rescued",
+                    "npc_orange_rescued":  "npc-orange-rescued",
+                    "npc_yellow_rescued":  "npc-yellow-rescued",
+                    "npc_green_rescued":  "npc-green-rescued",
+                    "npc_blue_rescued":  "npc-blue-rescued",
+                    "npc_violet_rescued":  "npc-violet-rescued"
+                }
+}

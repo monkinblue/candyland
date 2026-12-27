@@ -16,8 +16,8 @@ ui-debug.log
 
 # Temporary asset generation scratch files & raw personal source photos
 scripts/tmp/
-assets/
-board/
+/assets/
+/board/
 
 # Logs & OS files
 logs/

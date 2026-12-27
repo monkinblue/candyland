@@ -1,0 +1,561 @@
+/* ==========================================================================
+   Emma's Rainbow Sketchbook — Warm Sketchbook Paper & Wax-Crayon Design System
+   ========================================================================== */
+
+:root {
+  /* Cold-press sketchbook paper tones (extracted from Emma's drawings) */
+  --paper-cream: #faf4e6;
+  --paper-warm: #f3e8d2;
+  --paper-tint: #fffaf0;
+  --paper-shadow: #dfd0b4;
+  --paper-edge: #c7b493;
+
+  /* Emma's creature & ink crayon tones */
+  --ink-charcoal: #2c2528;
+  --ink-soft: #564a4f;
+  --crayon-pink: #d97a9e;
+  --crayon-pink-deep: #c45d86;
+  --crayon-indigo: #5856a8;
+  --crayon-tummy: #4a448a;
+  --crayon-sprout: #2c9657;
+  --crayon-terracotta: #cc6b3a;
+  --crayon-smudge: #41292c;
+
+  /* Emma's 6 Rainbow Crayon Bands + soft pastel paper washes */
+  --rainbow-red: #d93a2b;
+  --rainbow-red-soft: #fce0db;
+  --rainbow-orange: #e5782e;
+  --rainbow-orange-soft: #fde8d4;
+  --rainbow-yellow: #f2c938;
+  --rainbow-yellow-soft: #fdf5cc;
+  --rainbow-green: #2d9b56;
+  --rainbow-green-soft: #d7f2e0;
+  --rainbow-blue: #2c85c8;
+  --rainbow-blue-soft: #d5ebfb;
+  --rainbow-violet: #624fb0;
+  --rainbow-violet-soft: #e6dff9;
+  --rainbow-magenta: #dc7aa8;
+
+  /* Whimsical storybook font stacks with offline local rounded fallbacks */
+  --font-display: 'Fredoka', 'Nunito', 'Quicksand', ui-rounded, 'SF Pro Rounded',
+    'Segoe UI Rounded', 'Comic Sans MS', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Patrick Hand', 'Chalkboard SE', 'Segoe Print', 'Bradley Hand',
+    ui-rounded, cursive, sans-serif;
+
+  /* Accessible fluid type scale (max <= 2.5x min for 200% zoom compliance) */
+  --text-xs: clamp(0.85rem, 0.78rem + 0.35vw, 1.05rem);
+  --text-sm: clamp(0.95rem, 0.88rem + 0.4vw, 1.2rem);
+  --text-base: clamp(1.05rem, 0.96rem + 0.5vw, 1.35rem);
+  --text-lg: clamp(1.25rem, 1.08rem + 0.85vw, 1.75rem);
+  --text-xl: clamp(1.6rem, 1.25rem + 1.5vw, 2.5rem);
+  --text-title: clamp(2rem, 1.45rem + 2.4vw, 3.6rem);
+
+  /* Kid-friendly giant interactive hit targets (WCAG 2.5.5+ and ages 4-7) */
+  --target-size: 52px;
+  --target-gap: 0.75rem;
+
+  /* Organic hand-drawn border radii & warm shadows */
+  --radius-sketch: 26px 21px 28px 23px / 22px 27px 23px 26px;
+  --radius-button: 22px 18px 24px 20px / 19px 23px 20px 22px;
+  --radius-pill: 999px;
+  --shadow-paper: 0 10px 28px rgb(65 41 44 / 0.14), 0 3px 0 var(--paper-edge);
+  --shadow-crayon: 0 6px 0 rgb(44 37 40 / 0.22), 0 12px 22px rgb(65 41 44 / 0.15);
+  --shadow-crayon-pressed: 0 2px 0 rgb(44 37 40 / 0.24), 0 4px 10px rgb(65 41 44 / 0.12);
+
+  /* Safe-area edge insets */
+  --safe-top: max(0.75rem, env(safe-area-inset-top, 0px));
+  --safe-right: max(0.75rem, env(safe-area-inset-right, 0px));
+  --safe-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+  --safe-left: max(0.75rem, env(safe-area-inset-left, 0px));
+
+  /* Physics-based spring & bounce easing with graceful fallback */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring-fallback: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring: linear(
+    0,
+    0.009,
+    0.035 2.1%,
+    0.141 4.4%,
+    0.723 12.9%,
+    0.938 16.7%,
+    1.017,
+    1.077,
+    1.121,
+    1.149 24.3%,
+    1.159,
+    1.163,
+    1.161,
+    1.154 29.9%,
+    1.129 32.8%,
+    1.051 39.6%,
+    1.017 43.1%,
+    0.991,
+    0.977 51%,
+    0.974 53.8%,
+    0.975 57.1%,
+    0.997 69.8%,
+    1.003 76.9%,
+    1.004 83.8%,
+    1
+  );
+  --ease-bounce: linear(
+    0,
+    0.214 14.7%,
+    0.386 23.7%,
+    0.598 31.9%,
+    0.999 44.7%,
+    0.807 52.6%,
+    0.762 56%,
+    0.747 59.4%,
+    0.758 62.4%,
+    0.793 65.6%,
+    0.999 77.4%,
+    0.961 81.2%,
+    0.949 84.8%,
+    0.956 88%,
+    0.993 95.5%,
+    1
+  );
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 60px;
+    --target-gap: 0.9rem;
+  }
+}
+
+/* ==========================================================================
+   Base Reset & Zero-Scroll / Zero-Overscroll Fullscreen Stage
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overscroll-behavior: none;
+  background-color: var(--paper-cream);
+  color: var(--ink-charcoal);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg,
+canvas,
+video {
+  max-inline-size: 100%;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p,
+li {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:where(
+    button,
+    select,
+    textarea,
+    input:not([type='checkbox'], [type='radio']),
+    [role='button'],
+    nav a
+  ) {
+  min-block-size: var(--target-size);
+  min-inline-size: var(--target-size);
+}
+
+/* High-contrast hand-drawn crayon focus indicator for keyboard & switch users */
+:focus-visible {
+  outline: 4px solid var(--crayon-indigo);
+  outline-offset: 4px;
+}
+
+/* Visually hidden accessibility utility (keeps element in accessibility tree) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+[inert],
+[inert] * {
+  opacity: 0.55;
+  cursor: default;
+  user-select: none;
+}
+
+/* ==========================================================================
+   App Shell, Canvas Stage & Overlay Layer
+   ========================================================================== */
+
+.app-shell {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  width: 100dvw;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background-color: var(--paper-cream);
+  background-image:
+    radial-gradient(circle at 18% 20%, rgb(255 250 240 / 0.85), transparent 55%),
+    radial-gradient(circle at 84% 78%, rgb(243 232 210 / 0.65), transparent 60%);
+  container: app / inline-size;
+}
+
+.stage-region {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+}
+
+.game-canvas:focus-visible {
+  outline: 4px solid var(--crayon-indigo);
+  outline-offset: -6px;
+}
+
+.ui-root {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  container: ui-stage / inline-size;
+}
+
+.ui-root > * {
+  pointer-events: auto;
+}
+
+/* Helper for transparent HUD containers that shouldn't block canvas taps */
+.ui-passthrough {
+  pointer-events: none;
+}
+
+.ui-passthrough button,
+.ui-passthrough a,
+.ui-passthrough input,
+.ui-passthrough dialog,
+.ui-passthrough .ui-interactive {
+  pointer-events: auto;
+}
+
+/* ==========================================================================
+   Authentic Warm Sketchbook Paper Cards & Hand-Drawn Crayon Controls
+   ========================================================================== */
+
+.paper-card {
+  position: relative;
+  background-color: var(--paper-tint);
+  background-image:
+    radial-gradient(circle at 12% 14%, rgb(255 255 255 / 0.75), transparent 45%),
+    radial-gradient(circle at 88% 86%, rgb(223 208 180 / 0.35), transparent 55%),
+    repeating-linear-gradient(
+      -4deg,
+      rgb(201 183 150 / 0.05) 0 2px,
+      transparent 2px 9px
+    );
+  border: 4px solid var(--ink-charcoal);
+  border-radius: var(--radius-sketch);
+  box-shadow: var(--shadow-paper);
+  color: var(--ink-charcoal);
+}
+
+.paper-card--crayon {
+  border-color: var(--crayon-pink);
+  box-shadow:
+    0 0 0 3px var(--paper-tint),
+    0 0 0 6px rgb(88 86 168 / 0.28),
+    var(--shadow-paper);
+}
+
+.crayon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-inline-size: var(--target-size);
+  min-block-size: var(--target-size);
+  padding: 0.65rem 1.35rem;
+  border: 3.5px solid var(--ink-charcoal);
+  border-radius: var(--radius-button);
+  background-color: var(--paper-tint);
+  color: var(--ink-charcoal);
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  box-shadow: var(--shadow-crayon);
+  transition:
+    background-color 0.18s var(--ease-smooth),
+    border-color 0.18s var(--ease-smooth),
+    color 0.18s var(--ease-smooth),
+    box-shadow 0.16s var(--ease-smooth);
+}
+
+.crayon-btn:hover {
+  background-color: var(--rainbow-yellow-soft);
+}
+
+.crayon-btn:active {
+  box-shadow: var(--shadow-crayon-pressed);
+}
+
+.crayon-btn--primary {
+  background: linear-gradient(180deg, #ff99be 0%, var(--crayon-pink) 100%);
+  border-color: var(--ink-charcoal);
+  color: #fffdf8;
+  text-shadow: 0 2px 0 rgb(44 37 40 / 0.35);
+}
+
+.crayon-btn--primary:hover {
+  background: linear-gradient(180deg, #ffa8c8 0%, var(--crayon-pink-deep) 100%);
+}
+
+.crayon-btn--rainbow {
+  background: linear-gradient(
+    115deg,
+    var(--rainbow-red) 0%,
+    var(--rainbow-orange) 22%,
+    var(--rainbow-yellow) 44%,
+    var(--rainbow-green) 64%,
+    var(--rainbow-blue) 82%,
+    var(--rainbow-violet) 100%
+  );
+  color: #fffdf8;
+  text-shadow: 0 2px 3px rgb(44 37 40 / 0.55);
+}
+
+.crayon-btn--icon {
+  padding: 0.5rem;
+  border-radius: 50%;
+  inline-size: var(--target-size);
+  block-size: var(--target-size);
+}
+
+.crayon-btn[aria-pressed='true'] {
+  background-color: var(--rainbow-violet-soft);
+  border-color: var(--crayon-indigo);
+}
+
+/* Tactile bounce/lift motion opted-in only when motion is allowed */
+@media (prefers-reduced-motion: no-preference) {
+  .crayon-btn {
+    transition:
+      transform 0.32s var(--ease-spring-fallback),
+      background-color 0.18s var(--ease-smooth),
+      border-color 0.18s var(--ease-smooth),
+      box-shadow 0.16s var(--ease-smooth);
+    transition-timing-function: var(--ease-spring), var(--ease-smooth),
+      var(--ease-smooth), var(--ease-smooth);
+  }
+
+  .crayon-btn:hover {
+    transform: translateY(-3px) scale(1.04) rotate(-0.8deg);
+  }
+
+  .crayon-btn:active {
+    transform: translateY(3px) scale(0.96);
+  }
+}
+
+/* ==========================================================================
+   Storybook Overlays, HUD Safe Zones, Dialogs & Scrollable Panels
+   ========================================================================== */
+
+.hud-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--target-gap);
+  padding: var(--safe-top) var(--safe-right) 0.5rem var(--safe-left);
+  pointer-events: none;
+}
+
+.hud-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--target-gap);
+  padding: 0.5rem var(--safe-right) var(--safe-bottom) var(--safe-left);
+  pointer-events: none;
+}
+
+.storybook-text {
+  font-family: var(--font-hand);
+  font-size: var(--text-lg);
+  line-height: 1.45;
+  color: var(--ink-charcoal);
+}
+
+.speech-bubble {
+  position: relative;
+  max-inline-size: min(32rem, 90cqi);
+  padding: 1rem 1.35rem;
+  background-color: var(--paper-tint);
+  border: 3.5px solid var(--ink-charcoal);
+  border-radius: var(--radius-sketch);
+  box-shadow: var(--shadow-paper);
+  font-family: var(--font-hand);
+  font-size: var(--text-lg);
+}
+
+.sketchbook-dialog {
+  max-inline-size: min(56rem, calc(100dvw - 2rem));
+  max-block-size: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background-color: var(--paper-tint);
+  border: 4px solid var(--ink-charcoal);
+  border-radius: var(--radius-sketch);
+  box-shadow: var(--shadow-paper);
+  color: var(--ink-charcoal);
+}
+
+.sketchbook-dialog::backdrop {
+  background: rgb(65 41 44 / 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.noscript-card {
+  max-inline-size: 32rem;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: var(--paper-tint);
+  border: 4px solid var(--ink-charcoal);
+  border-radius: var(--radius-sketch);
+  text-align: center;
+}
+
+/* ==========================================================================
+   Opt-in Storybook Animations (Compositor-Friendly & Reduced-Motion Aware)
+   ========================================================================== */
+
+@keyframes crayon-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-0.6deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(0.8deg);
+  }
+}
+
+@keyframes crayon-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes crayon-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-3.5deg);
+  }
+  75% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-float {
+    animation: crayon-float 3.6s ease-in-out infinite;
+  }
+
+  .animate-pop-in {
+    animation: crayon-pop-in 0.42s var(--ease-spring-fallback) both;
+    animation-timing-function: var(--ease-spring);
+  }
+
+  .animate-wiggle:hover {
+    animation: crayon-wiggle 0.48s ease-in-out;
+  }
+}
+
+/* Container-responsive adjustments for compact screens / tablets */
+@container ui-stage (inline-size < 40rem) {
+  .crayon-btn {
+    padding: 0.55rem 1rem;
+  }
+
+  .paper-card {
+    border-width: 3px;
+  }
+}

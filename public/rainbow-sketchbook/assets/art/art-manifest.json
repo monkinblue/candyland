@@ -1,0 +1,158 @@
+{
+  "version": 3,
+  "project": "Emma's Rainbow Sketchbook",
+  "styleMedium": "Authentic hand-drawn wax-crayon and oil-pastel picture-book art on warm off-white cold-press toothy sketchbook paper (#F7F3EC), matched directly to Emma's two original drawings and verified against museum-grade rubric rules (R-A: exact 6-band red-core rainbow dome; R-B: zero baked gameplay objects in backdrops; R-C: canonical Wigglebean anatomy).",
+  "assets": [
+    {
+      "id": "emma-original-creature",
+      "path": "/rainbow-sketchbook/assets/art/emma-original-creature.jpg",
+      "width": 3072,
+      "height": 4080,
+      "format": "jpeg",
+      "bytes": 2675535,
+      "category": "original-keepsake",
+      "purpose": "Emma's untouched original crayon drawing of Wigglebean (Keepsake Gallery centerpiece & Title/Finale dedication tribute)",
+      "paletteNotes": "Warm off-white paper (#F4EFE6), dusty rose-pink outline (#D97A9E), tall left ear with charcoal crossbar, 3 charcoal hair tufts (#2C2528), royal indigo tummy & 18+ tapered wiggly legs (#4A448A / #5856A8), emerald belly sprout (#2C9657), terracotta hill framing (#CC6B3A)"
+    },
+    {
+      "id": "emma-original-rainbow",
+      "path": "/rainbow-sketchbook/assets/art/emma-original-rainbow.jpg",
+      "width": 4080,
+      "height": 3072,
+      "format": "jpeg",
+      "bytes": 2975014,
+      "category": "original-keepsake",
+      "purpose": "Emma's untouched original oil-pastel rainbow drawing with red core dome, pink zigzags, terracotta spiral sun, and dark cocoa-plum smudge (Keepsake Gallery centerpiece & Finale tribute)",
+      "paletteNotes": "Fiery tomato-red inner core (#D93A2B), sunny yellow (#F2C938), fresh green (#2D9B56), cerulean blue (#2C85C8), royal purple & periwinkle outer arches (#624FB0 / #5B61B5), hot-pink zigzag ribbons (#DC7AA8), terracotta spiral sun (#CC6B3A), cocoa-plum smudge (#41292C)"
+    },
+    {
+      "id": "paper-grain",
+      "path": "/rainbow-sketchbook/assets/art/paper-grain.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "png",
+      "bytes": 819290,
+      "category": "texture",
+      "seamless": true,
+      "purpose": "Mathematically seamless 1024x1024 warm cold-press cotton-rag drawing paper tooth texture for Canvas 2D multiply overlay & crayon brush masking",
+      "paletteNotes": "Neutral warm ivory cream avg RGB (247, 243, 237) / #F7F3EC, luminance range 226.5-254.0, subtle directional tooth relief & organic cotton fibers"
+    },
+    {
+      "id": "title-cover",
+      "path": "/rainbow-sketchbook/assets/art/title-cover.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1843405,
+      "category": "storybook-plate",
+      "purpose": "Full-bleed 16:9 Title Screen storybook cover plate (Round 3): generous top 30% empty cream title headroom, Emma's exact 6-band red-core rainbow dome bathed in a soft golden crayon halo, canonical Wigglebean (unfilled cream body, left-ear charcoal crossbar cleanly across ear, 3 upright springy black hair tufts, welcoming gaze, 2 waving thin tapered legs) grounded on a layered peach/rose/terracotta wildflower hill, terracotta spiral sun with yellow loops, margin pink ribbons (no text)",
+      "paletteNotes": "Warm cream paper (#F8F4EA), soft golden dome halo (#FAE19A), sunlit peach/rose/terracotta layered hill (#D68356 / #EAB49A), Wigglebean unfilled cream body with rose-pink outline (#D97A9E), indigo tummy/legs (#4A448A), emerald sprout (#2C9657), exact 6-band red-core rainbow dome + margin pink loops (#DC7AA8)"
+    },
+    {
+      "id": "story-opening",
+      "path": "/rainbow-sketchbook/assets/art/story-opening.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1832186,
+      "category": "storybook-plate",
+      "purpose": "Opening Storybook Spread plate (Round 2): exact 6-band red-core rainbow dome with tangled cocoa-plum crayon-scribble Grumble-Smudge (armless, blushing, accidental eyes-shut sneeze) spraying 6-color crayon sparkles while right side fades to faint graphite pencil lines; canonical Wigglebean (with left-ear crossbar & surprised 'o' mouth) reacts on left hill; terracotta spiral sun upper right (no text)",
+      "paletteNotes": "Warm cream sketchbook paper (#F7F3EA), exact 6-band red-core rainbow (#D93A2B to #624FB0), tangled cocoa-plum scribble Grumble-Smudge (#4B3135) with rose blush, 6-color sparkle spray, faint graphite sketch fade (#9B948D), terracotta spiral sun (#CC6B3A)"
+    },
+    {
+      "id": "story-finale-hug",
+      "path": "/rainbow-sketchbook/assets/art/story-finale-hug.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1764479,
+      "category": "storybook-plate",
+      "purpose": "Grand Finale picture-book plate (Round 2 r2_v2, 9.55 PASS): Studio Ghibli quiet tenderness with generous calm cream paper (ma), canonical Wigglebean (unfilled cream body, native left-ear charcoal crossbar, 3 hair squiggles, blissfully closed eyes, thin tapered periwinkle crayon-stroke legs, Emma's lower-left doodle-paw homage) hugging a fluffy tangled cocoa-plum crayon-scribble Grumble-Smudge (~70% size, hugging back in blushing bliss) in front of a soft warm golden glow, calm 6-band red-core rainbow dome, spiral sun, 5 crayon hearts, and low flower strip (no text)",
+      "paletteNotes": "Calm warm cream paper (#F7F3EA), soft golden crayon halo (#FBE9B9), gentle pastel 6-band rainbow dome, tangled cocoa-plum Grumble-Smudge (#4D3236) with rosy cheeks (#E590A8), Wigglebean rose-pink/indigo/emerald canon, soft meadow green (#8AB876)"
+    },
+    {
+      "id": "bg-hub",
+      "path": "/rainbow-sketchbook/assets/art/bg-hub.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1670020,
+      "category": "backdrop",
+      "pageId": "hub",
+      "purpose": "Rainbow Hub Page panoramic parallax backdrop (Round 3): 60% calm luminous open cream paper sky (zero baked rainbow arcs or sun so live engine renders them cleanly), two faint lilac & periwinkle Emma sky-loop ribbons positioned fully inside top corners, luminous sunlit warm peach, apricot, dusty-rose & terracotta directional wax-crayon hills with dainty cream & pink wildflowers below",
+      "paletteNotes": "Luminous warm cream sky (#F8F4EA), subtle inside-margin lilac & periwinkle corner sky loops (#C9AEDB / #A9BDE6), warm sunlit peach, apricot, rose & terracotta directional crayon hills (#F4BE91 / #E59887 / #D37F58)"
+    },
+    {
+      "id": "bg-red",
+      "path": "/rainbow-sketchbook/assets/art/bg-red.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1925279,
+      "category": "backdrop",
+      "pageId": "red",
+      "purpose": "Ember Bounce Meadow panoramic parallax backdrop with airy blush-cream sky, rose-coral crayon clouds, rolling crimson/berry/coral oil-pastel hills, hand-drawn poppies, and drifting amber pollen (paired with runtime cream haze)",
+      "paletteNotes": "Soft blush-cream sky (#FAF0E9), coral-rose clouds (#E9A99B), warm crimson & coral-rose rolling hills (#CE5552 / #E6826C), berry poppy accents (#D93A2B)"
+    },
+    {
+      "id": "bg-orange",
+      "path": "/rainbow-sketchbook/assets/art/bg-orange.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1671987,
+      "category": "backdrop",
+      "pageId": "orange",
+      "purpose": "Spiral-Sun Canyon panoramic parallax backdrop (Round 2): clean 60% sunlit apricot-cream sky with only 2 faint warm breeze swirls (zero baked suns), and soft chunky childlike storybook terracotta & golden-apricot canyon arches and sandy dunes below",
+      "paletteNotes": "Airy sunlit apricot-cream sky (#FAF4E7), whisper-soft peach breeze strokes (#F0CBB0), soft rounded golden-apricot & terracotta crayon arches (#DC9559 / #CA7B4D)"
+    },
+    {
+      "id": "bg-yellow",
+      "path": "/rainbow-sketchbook/assets/art/bg-yellow.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1701197,
+      "category": "backdrop",
+      "pageId": "yellow",
+      "purpose": "Giggle-Cloud Peaks panoramic parallax backdrop (Round 2): open luminous ivory-gold sky with soft radiant honey-gold crayon sunbeams (zero baked kites or stars) above a Ghibli cloud bowl of fluffy buttercup clouds shaded with cool periwinkle & lilac undersides so yellow foreground silhouettes pop",
+      "paletteNotes": "Luminous ivory-cream sky (#FAF6E8), gentle honey-gold sunbeams (#F7E7B5), buttercup cloud crests (#F8E496) with complementary periwinkle & dusty-lilac crayon shadows (#A9BBE0 / #C7B7D9)"
+    },
+    {
+      "id": "bg-green",
+      "path": "/rainbow-sketchbook/assets/art/bg-green.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 2336848,
+      "category": "backdrop",
+      "pageId": "green",
+      "purpose": "Belly-Sprout Jungle panoramic parallax backdrop with open sunlit mint-cream center sky, lush emerald & spring-green curling oil-pastel proscenium vines framing screen edges, scalloped leaves with dewdrops, and gentle sunlit green hills (paired with runtime cream haze)",
+      "paletteNotes": "Open mint-cream sky (#EEF5EA), sunlit spring meadow (#B6D47D), lush emerald & sage framing vines and leaves (#4B9255 / #78B162)"
+    },
+    {
+      "id": "bg-blue",
+      "path": "/rainbow-sketchbook/assets/art/bg-blue.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1595342,
+      "category": "backdrop",
+      "pageId": "blue",
+      "purpose": "Puddle-Ripple Lagoon panoramic parallax backdrop (Round 2): open 60% serene sky-cream with two soft powdery-cerulean crayon clouds (zero baked bubbles), chunky childlike cerulean/aqua/periwinkle crayon ribbon waterfalls flowing into a rippled lagoon bordered by soft warm sand-cream & lilac-periwinkle pebble rocks (zero gray)",
+      "paletteNotes": "Serene open sky-cream (#F6F5ED), soft cerulean crayon clouds (#8ABEE0), aqua & cerulean ribbon waterfalls (#69B7CF / #4F92C5), warm sand-cream & lilac-periwinkle pebbles (#E8D5B5 / #B3A8CE)"
+    },
+    {
+      "id": "bg-violet",
+      "path": "/rainbow-sketchbook/assets/art/bg-violet.png",
+      "width": 1344,
+      "height": 756,
+      "format": "png",
+      "bytes": 1938309,
+      "category": "backdrop",
+      "pageId": "violet",
+      "purpose": "Zigzag Aurora Arch panoramic parallax backdrop with luminous airy lavender-cream sky, sweeping hot-pink & periwinkle crayon zigzag aurora ribbons, tiny crayon stars, and misty violet-plum & dusty-rose hills (paired with top-weighted runtime cream haze)",
+      "paletteNotes": "Airy twilight-lavender cream sky (#EFE9F4), hot-pink & orchid zigzag aurora ribbons (#DA74A8 / #8E7CC3), soft misty violet & dusty-rose hills (#A69AC9 / #CFA2B0)"
+    }
+  ]
+}

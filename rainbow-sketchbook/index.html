@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#FAF4E6" />
+    <meta
+      name="description"
+      content="Emma's Rainbow Sketchbook — a living wax-crayon and oil-pastel storybook adventure."
+    />
+    <title>Emma's Rainbow Sketchbook</title>
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FAF4E6'/%3E%3Cpath d='M10 46 A22 22 0 0 1 54 46' fill='none' stroke='%23624FB0' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M15 46 A17 17 0 0 1 49 46' fill='none' stroke='%232C85C8' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 46 A12 12 0 0 1 44 46' fill='none' stroke='%232D9B56' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M25 46 A7 7 0 0 1 39 46' fill='none' stroke='%23F2C938' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23D93A2B'/%3E%3C/svg%3E"
+    />
+
+    <!-- Storybook typography with graceful offline local rounded fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Patrick+Hand&display=swap"
+    />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <main id="stage-region" class="stage-region">
+        <h1 class="visually-hidden">Emma's Rainbow Sketchbook</h1>
+        <canvas
+          id="game-canvas"
+          class="game-canvas"
+          role="img"
+          aria-label="Emma's Rainbow Sketchbook interactive crayon world"
+          tabindex="0"
+        ></canvas>
+      </main>
+
+      <div id="ui-root" class="ui-root"></div>
+
+      <div
+        id="sr-announcer"
+        class="visually-hidden"
+        aria-live="polite"
+        aria-atomic="true"
+      ></div>
+    </div>
+
+    <noscript>
+      <div class="noscript-card">
+        <h2>Emma's Rainbow Sketchbook needs JavaScript</h2>
+        <p>
+          Please enable JavaScript in your browser so Wigglebean and the crayon
+          rainbow can come to life!
+        </p>
+      </div>
+    </noscript>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
